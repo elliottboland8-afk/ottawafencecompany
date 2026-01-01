@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ottawa Fence Company | 2026 Spring Installations</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { 
+            --forest-green: #2e3b23; 
+            --muted-gold: #c2a36d; 
+            --off-white: #fdfcf9; 
+            --dark-text: #2a2a2a;
+            --hero-overlay: rgba(29, 36, 23, 0.8); 
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Roboto', sans-serif; color: var(--dark-text); line-height: 1.6; background-color: var(--off-white); }
+        
+        nav { background: var(--forest-green); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-weight: 700; color: #fff; text-decoration: none; font-family: 'Montserrat'; }
+        .nav-phone { font-weight: 700; color: var(--muted-gold); text-decoration: none; border: 1px solid var(--muted-gold); padding: 6px 12px; border-radius: 3px; }
+        
+        /* FORCING HERO VISIBILITY */
+        .hero { 
+            min-height: 60vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            color: white; 
+            padding: 40px 20px;
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+            background-position: center !important;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; font-family: 'Montserrat'; }
+        
+        .btn { background: var(--muted-gold); color: var(--forest-green); padding: 14px 30px; text-decoration: none; font-weight: bold; text-transform: uppercase; display: inline-block; margin-top: 20px; }
+
+        .section-padding { padding: 5rem 8%; }
+        .service-block { margin-bottom: 4rem; display: flex; flex-wrap: wrap; gap: 2rem; }
+        .service-text { flex: 1; min-width: 300px; }
+        
+        /* FORCING SERVICE IMAGE VISIBILITY */
+        .service-image { 
+            flex: 1; 
+            min-width: 300px; 
+            height: 400px !important; 
+            display: block !important;
+            background-size: cover !important;
+            background-position: center !important;
+            background-color: #eee; /* Light grey if image fails */
+            border: 2px dashed transparent; 
+        }
+
+        /* FORCING GALLERY VISIBILITY */
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
+        .gallery-item { 
+            height: 300px !important; 
+            display: block !important; 
+            background-size: cover !important;
+            background-position: center !important;
+            background-color: #eee;
+            border: 1px solid #ddd;
+        }
+
+        /* TROUBLESHOOTING: Show red border if file is actually missing from server */
+        .service-image:empty, .gallery-item:empty { border-color: red; }
+
+        .contact-form { background: #fff; padding: 2rem; border-top: 4px solid var(--muted-gold); }
+        form input, form textarea, form select { width: 100%; padding: 12px; margin-bottom: 1rem; border: 1px solid #ccc; }
+        form button { width: 100%; background: var(--forest-green); color: white; border: none; padding: 15px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#" class="logo">OTTAWA FENCE CO.</a>
+    <a href="tel:6138640595" class="nav-phone">613-864-0595</a>
+</nav>
+
+<section class="hero" style="background: linear-gradient(var(--hero-overlay), var(--hero-overlay)), url('images/western-red-cedar-fence-greely.jpg');">
+    <h1>Ottawa’s Wood Fence Specialist</h1>
+    <p>Premium installations built to last. Now booking 2026 projects across the Greater Ottawa Area.</p>
+    <a href="#contact" class="btn">SECURE YOUR SPRING DATE</a>
+</section>
+
+<section class="section-padding">
+    <div class="service-block">
+        <div class="service-text">
+            <h2>Western Red Cedar Fencing</h2>
+            <p>Specializing in custom gates and high-end privacy fences in The Glebe and Westboro.</p>
+        </div>
+        <div class="service-image" style="background-image: url('images/cedar.jpg');"></div>
+    </div>
+
+    <div class="service-block" style="flex-direction: row-reverse;">
+        <div class="service-text">
+            <h2>Pressure Treated Wood Fencing</h2>
+            <p>Durability for Kanata, Barrhaven, and Richmond backyards.</p>
+        </div>
+        <div class="service-image" style="background-image: url('images/best-wood-fence-builder-richmond.jpg');"></div>
+    </div>
+
+    <div class="service-block">
+        <div class="service-text">
+            <h2>Expert Wood & PVC Repairs</h2>
+            <p>Keep your property secure with expert assessments and repairs.</p>
+        </div>
+        <div class="service-image" style="background-image: url('images/pvc-vinyl-fence-barrhaven-ottawa.jpg');"></div>
+    </div>
+</section>
+
+<section class="gallery section-padding" style="background: #f4f4f4;">
+    <h2 style="text-align: center; margin-bottom: 2rem;">Our Work Across Ottawa</h2>
+    <div class="gallery-grid">
+        <div class="gallery-item" style="background-image: url('images/pressure-treated-fence-westboro-ottawa.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/custom-cedar-gate-glebe-ottawa.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/pressure-treated-wood-gate-richmond-on.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/modern-fence-installation-kanata.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/best-wood-fence-builder-richmond.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/privacy-fence-contractor-alta-vista.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/professional-fence-repair-ottawa.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/western-red-cedar-fence-greely.jpg');"></div>
+        <div class="gallery-item" style="background-image: url('images/pvc-vinyl-fence-barrhaven-ottawa.jpg');"></div>
+    </div>
+</section>
+
+<section id="contact" class="section-padding">
+    <div class="contact-form">
+        <h2>Book Your Spring 2026 Date</h2>
+        <p style="margin-bottom: 1.5rem;">Secure your installation date now with a deposit.</p>
+        <form action="https://formspree.io/f/xwvedzow" method="POST">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="tel" name="phone" placeholder="Phone" required>
+            <input type="text" name="location" placeholder="Neighborhood" required>
+            <select name="service">
+                <option>Spring 2026 Installation</option>
+                <option>Repair</option>
+            </select>
+            <textarea name="message" rows="4" placeholder="Project details..."></textarea>
+            <button type="submit">SEND ESTIMATE REQUEST</button>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
